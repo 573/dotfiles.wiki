@@ -1,3 +1,5 @@
+NOTE: See https://github.com/573/YubiKey-Guide/tree/pushhere for a more upstream approach.
+
 When building the image to be written to USB (`lsblk` to figure out real `sXX` and then `sudo bash -c 'cp /nix/store/.../iso/nixos.iso /dev/sXX; sync'`) for the first time it [might be advisable](../../../Mic92/dotfiles/commit/dcc240e52fde423e2424144eef5053c29761b6d1#r72678352) to add the following line to [yubikey-image.nix](../../../Mic92/dotfiles/blob/dcc240e52fde423e2424144eef5053c29761b6d1/nixos/images/yubikey-image.nix):
 
 ```nix
